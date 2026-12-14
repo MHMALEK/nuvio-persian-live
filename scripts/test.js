@@ -56,7 +56,8 @@ async function main() {
   ok(cats.length >= 2 && cats.every((c) => c.type === TYPE), "manifest catalogs use type 'channel' (Nuvio live-TV type)", JSON.stringify(cats.map((c) => c.type)));
   ok(cats.every((c) => c.showInHome === true), "every catalog has showInHome: true (home rows)");
   const searchable = cats.filter((c) => (c.extra || []).some((e) => e.name === "search") && !(c.extra || []).some((e) => e.isRequired && e.name !== "search"));
-  ok(searchable.length === cats.length, "every catalog is searchable by Nuvio (supports 'search', nothing else required)", searchable.length + "/" + cats.length);
+  ok(searchable.length === 1 && searchable[0].id === "fa-live-all", "only the 'all' catalog declares search (apps query exactly one catalog)", JSON.stringify(searchable.map((c) => c.id)));
+  ok(cats.filter((c) => c.id !== "fa-live-all").every((c) => !(c.extra || []).some((e) => e.name === "search") && !(c.extraSupported || []).includes("search")), "category catalogs declare no search extra");
   ok(!cats.some((c) => (c.extra || []).some((e) => e.name === "search" && e.isRequired)), "no search-only catalog (those are hidden from Home)");
   const resNames = (man.resources || []).map((r) => (typeof r === "string" ? r : r.name));
   ok(["catalog", "meta", "stream"].every((r) => resNames.includes(r)), "manifest declares catalog, meta, stream");
@@ -102,7 +103,7 @@ async function main() {
     ["بی بی سی", ["bbc-persian"]],
     ["بی‌بی‌سی", ["bbc-persian"]],
     ["خبر", ["bbc-persian", "iran-international", "voa-persian", "irinn", "irinn2"]],
-    ["اخبار", ["irinn", "irinn2"]],
+    ["اخبار", ["bbc-persian", "iran-international", "voa-persian", "irinn", "irinn2"]],
     ["iran", ["iran-international"]],
     ["ایران اینترنشنال", ["iran-international"]],
     ["ورزش", ["varzesh"]],
@@ -131,6 +132,35 @@ async function main() {
     else if (expect.length === 0) good = got.size === 0;
     else good = expect.every((e) => got.has(e));
     ok(good, "search '" + q + "' -> [" + [...got].join(", ") + "]", "expected " + JSON.stringify(expect) + " statuses " + statuses.join(","));
+  }
+  // searches against EACH catalog (including category catalogs, as older cached manifests or
+  // clients that ignore the missing search extra may still request them): must be 200 + metas array
+  const perCatalogQueries = ["خبر", "bbc", "ورزش", "کودک", "منوتو", "zzqx"];
+  for (const c of cats) {
+    for (const q of perCatalogQueries) {
+      const r = await getJSON(catalogPath(c.id, { search: q }));
+      const isArr = r.json && Array.isArray(r.json.metas);
+      let good = r.status === 200 && isArr;
+      if (c.id === "fa-live-all" && ["خبر", "bbc", "ورزش", "کودک"].includes(q)) good = good && r.json.metas.length > 0;
+      ok(good, "search '" + q + "' on " + c.id + " -> HTTP " + r.status + (isArr ? ", " + r.json.metas.length + " result(s)" : ", no metas array"));
+    }
+  }
+  // percent-encoded vs raw (non-ASCII) path forms
+  for (const q of ["خبر", "بی بی سی", "bbc"]) {
+    const raw = "/catalog/" + TYPE + "/fa-live-all/search=" + q + ".json";
+    const encoded = catalogPath("fa-live-all", { search: q });
+    const a = await getJSON(raw.split("/").map((seg) => encodeURI(seg)).join("/"));
+    const b = await getJSON(encoded);
+    const c = await getJSON(raw); // fetch() percent-encodes non-ASCII itself; kept for the record
+    ok(a.status === 200 && b.status === 200 && a.json && b.json && a.json.metas.length === b.json.metas.length, "encoded and raw path forms agree for '" + q + "' (" + (b.json ? b.json.metas.length : "?") + " results)");
+  }
+  {
+    // raw UTF-8 bytes on the request line, as some clients/proxies may send
+    const { execFileSync } = require("child_process");
+    const out = execFileSync("curl", ["-s", "-o", "/dev/null", "-w", "%{http_code}", "--path-as-is", BASE + "/catalog/channel/fa-live-all/search=خبر.json"]).toString();
+    ok(out === "200", "raw UTF-8 request line search=خبر.json -> HTTP " + out);
+    const out2 = execFileSync("curl", ["-s", "-o", "/dev/null", "-w", "%{http_code}", "--path-as-is", BASE + "/catalog/channel/fa-live-sports/search=خبر.json"]).toString();
+    ok(out2 === "200", "raw UTF-8 request line on category catalog fa-live-sports search=خبر.json -> HTTP " + out2);
   }
   // single-catalog search on the 'all' catalog (what Nuvio requests per catalog)
   const r1 = await getJSON(catalogPath("fa-live-all", { search: "bbc" }));

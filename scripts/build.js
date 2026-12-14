@@ -16,7 +16,7 @@ const REPORT = path.join(ROOT, "status.json");
 const BASE_URL = process.env.ADDON_BASE_URL || "https://mhmalek.github.io/nuvio-persian-live";
 const TYPE = "channel";
 const ID_PREFIX = "fa-live:";
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 
 const args = new Set(process.argv.slice(2));
 
@@ -181,7 +181,8 @@ function build(channels, categories, status) {
         id: "fa-live-" + c.id,
         name: c.name,
         showInHome: true,
-        extra: [{ name: "search", isRequired: false }],
+        // No "search" extra: only the "all" catalog is searched, so apps never request
+        // /catalog/channel/fa-live-<category>/search=... (which would 404 for non-matching queries).
       })),
     ],
     behaviorHints: { configurable: false, configurationRequired: false },
@@ -213,7 +214,10 @@ function build(channels, categories, status) {
       name: "پخش زنده",
       title: ch.name + "\n" + ch.latin + (st.resolution ? " · تا " + st.resolution : ""),
       url: ch.url,
-      behaviorHints: { notWebReady: false },
+      // Telewebion serves its media playlists/segments with Access-Control-Allow-Origin limited to
+      // telewebion.ir and rejects HEAD, so browser players (Stremio Web) cannot play them.
+      // Native players (Nuvio on Android TV: ExoPlayer/libmpv) ignore CORS and play them fine.
+      behaviorHints: ch.url.includes("telewebion.ir") ? { notWebReady: true } : { notWebReady: false },
     }];
     for (const alt of ch.alternates || []) {
       if (alt.ok) streams.push({ name: "پخش زنده (پشتیبان)", title: ch.name + "\n" + (alt.label || alt.url), url: alt.url });
@@ -225,13 +229,15 @@ function build(channels, categories, status) {
   const order = new Map(channels.map((c, i) => [c.slug, i]));
   const bySlug = Object.fromEntries(channels.map((c) => [c.slug, c]));
   let files = 0;
+  // Search files for the searchable "all" catalog, plus defensive copies (including empty
+  // {"metas":[]}) under every category catalog for clients with an older cached manifest.
   const catalogIds = ["fa-live-all", ...usedCats.map((c) => "fa-live-" + c.id)];
   for (const catalogId of catalogIds) {
     const cat = usedCats.find((c) => "fa-live-" + c.id === catalogId);
     for (const [key, slugs] of index) {
       let list = [...slugs].map((s) => bySlug[s]).filter(Boolean);
       if (cat) list = list.filter((ch) => ch.category === cat.id);
-      if (!list.length) continue;
+      // keep empty results: a non-matching query must return {"metas":[]}, not 404
       list.sort((a, b) => order.get(a.slug) - order.get(b.slug));
       writeJSON(path.join(catDir, catalogId, "search=" + key + ".json"), { metas: list.map((ch) => metaPreview(ch, cats)) });
       files++;
