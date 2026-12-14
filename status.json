@@ -1,0 +1,225 @@
+{
+  "builtAt": "2026-12-14T07:01:18.510Z",
+  "baseUrl": "https://mhmalek.github.io/nuvio-persian-live",
+  "included": [
+    "bbc-persian",
+    "iran-international",
+    "voa-persian",
+    "irinn",
+    "irinn2",
+    "varzesh",
+    "irib3",
+    "ifilm",
+    "tamasha",
+    "namayesh",
+    "nasim",
+    "mbc-persia",
+    "pooya",
+    "omid",
+    "irib1",
+    "irib2",
+    "irib4",
+    "mostanad",
+    "ofogh",
+    "amouzesh",
+    "salamat",
+    "quran",
+    "faratar",
+    "tapesh"
+  ],
+  "excluded": [],
+  "results": {
+    "voa-persian": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 845436,
+      "resolution": "1920x1080",
+      "ms": 1048,
+      "checkedAt": "2026-12-14T07:00:44.077Z"
+    },
+    "iran-international": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 189504,
+      "resolution": "1280x720",
+      "ms": 1182,
+      "checkedAt": "2026-12-14T07:00:44.210Z"
+    },
+    "varzesh": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 252296,
+      "resolution": "1920x1082",
+      "ms": 2019,
+      "checkedAt": "2026-12-14T07:00:45.051Z"
+    },
+    "irinn": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 203040,
+      "resolution": "1920x1080",
+      "ms": 2401,
+      "checkedAt": "2026-12-14T07:00:45.431Z"
+    },
+    "ifilm": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 119380,
+      "resolution": "1920x1080",
+      "ms": 1310,
+      "checkedAt": "2026-12-14T07:00:45.520Z"
+    },
+    "irib3": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 167320,
+      "resolution": "1920x1082",
+      "ms": 1472,
+      "checkedAt": "2026-12-14T07:00:45.550Z"
+    },
+    "irinn2": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 164688,
+      "resolution": "1920x1080",
+      "ms": 2651,
+      "checkedAt": "2026-12-14T07:00:45.682Z"
+    },
+    "bbc-persian": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 199092,
+      "resolution": "960x540",
+      "ms": 2985,
+      "checkedAt": "2026-12-14T07:00:45.968Z"
+    },
+    "tamasha": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 191760,
+      "resolution": "1920x1080",
+      "ms": 1485,
+      "checkedAt": "2026-12-14T07:00:46.536Z"
+    },
+    "omid": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 106596,
+      "resolution": "1920x1080",
+      "ms": 1157,
+      "checkedAt": "2026-12-14T07:00:47.125Z"
+    },
+    "mbc-persia": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 189880,
+      "resolution": "1920x1080",
+      "ms": 1660,
+      "checkedAt": "2026-12-14T07:00:47.210Z"
+    },
+    "namayesh": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 171832,
+      "resolution": "1920x1080",
+      "ms": 1847,
+      "checkedAt": "2026-12-14T07:00:47.278Z"
+    },
+    "irib1": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 132352,
+      "resolution": "1920x1080",
+      "ms": 1019,
+      "checkedAt": "2026-12-14T07:00:47.555Z"
+    },
+    "pooya": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 211876,
+      "resolution": "1920x1080",
+      "ms": 1929,
+      "checkedAt": "2026-12-14T07:00:47.611Z"
+    },
+    "nasim": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 176532,
+      "resolution": "1920x1080",
+      "ms": 2163,
+      "checkedAt": "2026-12-14T07:00:47.683Z"
+    },
+    "mostanad": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 170516,
+      "resolution": "1920x1080",
+      "ms": 741,
+      "checkedAt": "2026-12-14T07:00:48.019Z"
+    },
+    "irib2": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 147016,
+      "resolution": "1920x1080",
+      "ms": 962,
+      "checkedAt": "2026-12-14T07:00:48.087Z"
+    },
+    "ofogh": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 167320,
+      "resolution": "1920x1080",
+      "ms": 984,
+      "checkedAt": "2026-12-14T07:00:48.539Z"
+    },
+    "amouzesh": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 181608,
+      "resolution": "720x576",
+      "ms": 1959,
+      "checkedAt": "2026-12-14T07:00:49.570Z"
+    },
+    "faratar": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 209432,
+      "resolution": "3840x2160",
+      "ms": 1629,
+      "checkedAt": "2026-12-14T07:00:49.716Z"
+    },
+    "irib4": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 146264,
+      "resolution": "720x576",
+      "ms": 2622,
+      "checkedAt": "2026-12-14T07:00:49.833Z"
+    },
+    "salamat": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 152468,
+      "resolution": "720x576",
+      "ms": 2291,
+      "checkedAt": "2026-12-14T07:00:49.974Z"
+    },
+    "quran": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 146640,
+      "resolution": "1920x1080",
+      "ms": 2066,
+      "checkedAt": "2026-12-14T07:00:50.085Z"
+    },
+    "tapesh": {
+      "ok": true,
+      "reason": "ok",
+      "segmentBytes": 1072916,
+      "resolution": "1920x1080",
+      "ms": 2721,
+      "checkedAt": "2026-12-14T07:00:51.260Z"
+    }
+  }
+}

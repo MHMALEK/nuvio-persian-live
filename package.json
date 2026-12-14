@@ -1,0 +1,11 @@
+{
+  "name": "nuvio-persian-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Stremio-protocol addon for Nuvio: Persian live TV channels, categorized home rows + search",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node scripts/test.js",
+    "refresh": "bash scripts/refresh.sh"
+  }
+}

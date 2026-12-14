@@ -1,0 +1,442 @@
+{
+  "categories": [
+    {
+      "id": "news",
+      "name": "اخبار",
+      "keywords": [
+        "اخبار",
+        "خبر",
+        "خبری",
+        "news"
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "ورزش",
+      "keywords": [
+        "ورزش",
+        "ورزشی",
+        "sports",
+        "sport"
+      ]
+    },
+    {
+      "id": "movies",
+      "name": "فیلم و سریال",
+      "keywords": [
+        "فیلم",
+        "سریال",
+        "فیلم و سریال",
+        "movie",
+        "movies",
+        "series",
+        "film"
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "کودک",
+      "keywords": [
+        "کودک",
+        "کودکان",
+        "بچه",
+        "kids",
+        "kid",
+        "children"
+      ]
+    },
+    {
+      "id": "general",
+      "name": "عمومی",
+      "keywords": [
+        "عمومی",
+        "general"
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "slug": "bbc-persian",
+      "name": "بی‌بی‌سی فارسی",
+      "latin": "BBC Persian",
+      "category": "news",
+      "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
+      "source": "BBC (پخش رسمی بی‌بی‌سی فارسی)",
+      "description": "تلویزیون فارسی بی‌بی‌سی؛ اخبار، گزارش و برنامه‌های خبری و تحلیلی به زبان فارسی. پخش زندهٔ رسمی و رایگان.",
+      "aliases": [
+        "بی بی سی",
+        "بیبیسی",
+        "بی‌بی‌سی",
+        "bbc",
+        "bbc persian",
+        "bbc farsi",
+        "bbcpersian"
+      ]
+    },
+    {
+      "slug": "iran-international",
+      "name": "ایران اینترنشنال",
+      "latin": "Iran International",
+      "category": "news",
+      "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
+      "source": "پخش‌کنندهٔ رسمی Iran International (ott.iranintl.com)",
+      "description": "شبکهٔ خبری فارسی‌زبان ایران اینترنشنال؛ اخبار شبانه‌روزی ایران و جهان. پخش زندهٔ رسمی و رایگان.",
+      "aliases": [
+        "ایران اینترنشنال",
+        "ایران اینترنشینال",
+        "اینترنشنال",
+        "iran international",
+        "iraninternational",
+        "iran intl"
+      ]
+    },
+    {
+      "slug": "voa-persian",
+      "name": "صدای آمریکا",
+      "latin": "VOA Persian",
+      "category": "news",
+      "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+      "source": "پخش‌کنندهٔ رسمی VOA Persian (ir.voanews.com/live)",
+      "description": "تلویزیون فارسی صدای آمریکا (VOA)؛ اخبار و برنامه‌های فارسی. پخش زندهٔ رسمی و رایگان.",
+      "aliases": [
+        "صدای آمریکا",
+        "صدای امریکا",
+        "voa",
+        "voa persian",
+        "voa farsi",
+        "voice of america"
+      ]
+    },
+    {
+      "slug": "irinn",
+      "name": "شبکه خبر",
+      "latin": "IRINN",
+      "category": "news",
+      "url": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ خبر صداوسیما (IRINN)؛ اخبار شبانه‌روزی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه خبر",
+        "خبر",
+        "irinn",
+        "irib news"
+      ]
+    },
+    {
+      "slug": "irinn2",
+      "name": "شبکه خبر ۲",
+      "latin": "IRINN 2",
+      "category": "news",
+      "url": "https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ خبر ۲ صداوسیما؛ اخبار و برنامه‌های خبری. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه خبر 2",
+        "شبکه خبر دو",
+        "خبر 2",
+        "خبر دو",
+        "irinn 2",
+        "irinn2"
+      ]
+    },
+    {
+      "slug": "varzesh",
+      "name": "شبکه ورزش",
+      "latin": "IRIB Varzesh",
+      "category": "sports",
+      "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ ورزش صداوسیما؛ مسابقات، فوتبال و برنامه‌های ورزشی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه ورزش",
+        "ورزش",
+        "فوتبال",
+        "varzesh",
+        "irib varzesh"
+      ]
+    },
+    {
+      "slug": "irib3",
+      "name": "شبکه سه",
+      "latin": "IRIB TV3",
+      "category": "sports",
+      "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ سه صداوسیما؛ ورزش، سرگرمی و برنامه‌های جوانان. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه سه",
+        "شبکه 3",
+        "سه",
+        "tv3",
+        "irib 3",
+        "irib3"
+      ]
+    },
+    {
+      "slug": "ifilm",
+      "name": "آی‌فیلم فارسی",
+      "latin": "iFilm Persian",
+      "category": "movies",
+      "url": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "آی‌فیلم فارسی؛ فیلم و سریال ایرانی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "ای فیلم",
+        "آی فیلم",
+        "آی‌فیلم",
+        "ایفیلم",
+        "ifilm",
+        "i film",
+        "ifilm persian"
+      ]
+    },
+    {
+      "slug": "tamasha",
+      "name": "شبکه تماشا",
+      "latin": "IRIB Tamasha",
+      "category": "movies",
+      "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ تماشا صداوسیما؛ فیلم و سریال. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "تماشا",
+        "شبکه تماشا",
+        "tamasha",
+        "hd"
+      ]
+    },
+    {
+      "slug": "namayesh",
+      "name": "شبکه نمایش",
+      "latin": "IRIB Namayesh",
+      "category": "movies",
+      "url": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ نمایش صداوسیما؛ فیلم و سریال خارجی دوبله‌شده. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "نمایش",
+        "شبکه نمایش",
+        "namayesh",
+        "دوبله"
+      ]
+    },
+    {
+      "slug": "nasim",
+      "name": "شبکه نسیم",
+      "latin": "IRIB Nasim",
+      "category": "movies",
+      "url": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ نسیم صداوسیما؛ سریال، سرگرمی و طنز. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "نسیم",
+        "شبکه نسیم",
+        "nasim"
+      ]
+    },
+    {
+      "slug": "mbc-persia",
+      "name": "ام‌بی‌سی پرشیا",
+      "latin": "MBC Persia",
+      "category": "movies",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+      "source": "پخش عمومی شبکهٔ MBC Persia",
+      "description": "MBC Persia؛ فیلم و سریال دوبله‌شده به فارسی. پخش زندهٔ رایگان.",
+      "aliases": [
+        "ام بی سی",
+        "امبیسی",
+        "ام‌بی‌سی",
+        "پرشیا",
+        "mbc",
+        "mbc persia",
+        "mbcpersia"
+      ]
+    },
+    {
+      "slug": "pooya",
+      "name": "شبکه پویا",
+      "latin": "IRIB Pooya",
+      "category": "kids",
+      "url": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ پویا صداوسیما؛ ویژهٔ کودکان و نوجوانان. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "پویا",
+        "شبکه پویا",
+        "pooya",
+        "pouya",
+        "puya"
+      ]
+    },
+    {
+      "slug": "omid",
+      "name": "شبکه امید",
+      "latin": "IRIB Omid",
+      "category": "kids",
+      "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ امید صداوسیما؛ برنامه‌های کودک و نوجوان. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "امید",
+        "شبکه امید",
+        "omid"
+      ]
+    },
+    {
+      "slug": "irib1",
+      "name": "شبکه یک",
+      "latin": "IRIB TV1",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ یک صداوسیما؛ شبکهٔ عمومی سراسری. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه یک",
+        "شبکه 1",
+        "یک",
+        "tv1",
+        "irib 1",
+        "irib1"
+      ]
+    },
+    {
+      "slug": "irib2",
+      "name": "شبکه دو",
+      "latin": "IRIB TV2",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ دو صداوسیما؛ شبکهٔ عمومی با برنامه‌های خانوادگی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه دو",
+        "شبکه 2",
+        "دو",
+        "tv2",
+        "irib 2",
+        "irib2"
+      ]
+    },
+    {
+      "slug": "irib4",
+      "name": "شبکه چهار",
+      "latin": "IRIB TV4",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ چهار صداوسیما؛ علم، فرهنگ و دانش. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "شبکه چهار",
+        "شبکه 4",
+        "چهار",
+        "tv4",
+        "irib 4",
+        "irib4"
+      ]
+    },
+    {
+      "slug": "mostanad",
+      "name": "شبکه مستند",
+      "latin": "IRIB Mostanad",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ مستند صداوسیما؛ فیلم‌های مستند. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "مستند",
+        "شبکه مستند",
+        "mostanad",
+        "documentary"
+      ]
+    },
+    {
+      "slug": "ofogh",
+      "name": "شبکه افق",
+      "latin": "IRIB Ofogh",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ افق صداوسیما؛ برنامه‌های فرهنگی و اجتماعی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "افق",
+        "شبکه افق",
+        "ofogh"
+      ]
+    },
+    {
+      "slug": "amouzesh",
+      "name": "شبکه آموزش",
+      "latin": "IRIB Amouzesh",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ آموزش صداوسیما؛ برنامه‌های آموزشی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "اموزش",
+        "آموزش",
+        "شبکه آموزش",
+        "amouzesh",
+        "amoozesh"
+      ]
+    },
+    {
+      "slug": "salamat",
+      "name": "شبکه سلامت",
+      "latin": "IRIB Salamat",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/salamat/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ سلامت صداوسیما؛ بهداشت و سلامت. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "سلامت",
+        "شبکه سلامت",
+        "salamat"
+      ]
+    },
+    {
+      "slug": "quran",
+      "name": "شبکه قرآن",
+      "latin": "IRIB Quran",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ قرآن صداوسیما؛ تلاوت و برنامه‌های قرآنی. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "قران",
+        "قرآن",
+        "شبکه قرآن",
+        "quran",
+        "koran"
+      ]
+    },
+    {
+      "slug": "faratar",
+      "name": "شبکه فراتر (UHD)",
+      "latin": "IRIB Faratar UHD",
+      "category": "general",
+      "url": "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8",
+      "source": "صداوسیما از طریق تلوبیون (telewebion.ir)",
+      "description": "شبکهٔ فراتر صداوسیما با کیفیت UHD. پخش زندهٔ رسمی از تلوبیون.",
+      "aliases": [
+        "فراتر",
+        "شبکه فراتر",
+        "faratar",
+        "uhd",
+        "4k"
+      ]
+    },
+    {
+      "slug": "tapesh",
+      "name": "تپش",
+      "latin": "Tapesh TV",
+      "category": "general",
+      "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "source": "پخش عمومی شبکهٔ Tapesh (tapesh.tv)",
+      "description": "شبکهٔ فارسی‌زبان تپش؛ برنامه‌های عمومی و سرگرمی. پخش زندهٔ رایگان.",
+      "aliases": [
+        "تپش",
+        "tapesh",
+        "pbc tapesh"
+      ]
+    }
+  ]
+}
